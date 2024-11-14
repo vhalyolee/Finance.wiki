@@ -16,24 +16,33 @@ def PCA(X, num_components):
     """
 
    
-    **First, perform normalization on the digits so that they have zero mean and unit variance**
+    
+    _First, perform normalization on the digits so that they have zero mean and unit variance_
+    
     X_normalized, mean = normalize(X) 
 
     _Then compute the data covariance matrix S_
+
+
     N, D = X_normalized.shape
     
-    S = 1/N*(X_normalized.T@X_normalized) # EDIT THIS
+    S = 1/N*(X_normalized.T@X_normalized) 
+
    _ S = np.cov(X_normalized, rowvar=False, bias=True)_
     
      _Next find eigenvalues and corresponding eigenvectors for S_
+
     _eig_vals, eig_vecs = eig(S)_
+
      _Take the top `num_components` of eig_vals and eig_vecs,_
      _This will be the corresponding principal values and components_
      _Remember that the eigenvectors are the columns of the matrix `eig_vecs`_
+
     principal_vals = eig_vals[:num_components]
     principal_components = eig_vecs[:, :num_components]
 
     _Due to precision errors, the eigenvectors might come out to be complex, so only take their real parts_
+
     principal_components = np.real(principal_components) 
 
      _ Reconstruct the data by projecting the normalized data on the basis spanned by the principal components_
@@ -41,6 +50,8 @@ def PCA(X, num_components):
      _but while projecting, we need them to be arranged along the columns_
      _Notice that we have subtracted the mean from X so make sure that you add it back_
      _to the reconstructed data_
+
     P = projection_matrix(principal_components)
-    reconst = ((P@X_normalized.T).T )+ mean
+    reconst = ((P@X_normalized.T).T )+ mean (Dont understand why its X@PT and not XT@P )
     return reconst, mean, principal_vals, principal_components
+
