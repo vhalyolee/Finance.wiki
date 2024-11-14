@@ -1,18 +1,22 @@
 ### Example of PCA code:
 
 def PCA(X, num_components):
+
     """
     Args:
+
         X: ndarray of size (N, D), where D is the dimension of the data,
            and N is the number of datapoints
         num_components: the number of principal components to use.
     Returns:
+
         the reconstructed data, the sample mean of the X, principal values
         and principal components
+
     """
 
    
-    _first perform normalization on the digits so that they have zero mean and unit variance_
+    **First, perform normalization on the digits so that they have zero mean and unit variance**
     X_normalized, mean = normalize(X) 
 
     _Then compute the data covariance matrix S_
