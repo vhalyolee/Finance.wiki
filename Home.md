@@ -10,5 +10,6 @@
 2. ### Time Series
    * [Example ](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Time%20Series%20Data.ipynb) of cleaning and calculating **ACF** and **PACF** 
    * [Here](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Augmented%20Dickey-Fuller%20Test.ipynb) you find code for Augmented Dickey Fuller Test 
+   * [Example of MA analysis](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/MA%20Model.ipynb) code
 
 
