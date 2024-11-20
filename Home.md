@@ -36,5 +36,7 @@
    *  Criteria to choose the model **AIC** or **BIC** that fit the TS AIC = 2 K - 2 Liklihood and BIC = ln (#n samples) K - 2 L
        * [Example](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Model%20Selection.ipynb)
        * [and the DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/catfish.csv)
+4. **Stock Trading** 
+   * [Simple buy and sell based on previous days](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) a simple stategy
  
 
