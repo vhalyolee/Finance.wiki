@@ -37,6 +37,8 @@
        * [Example](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Model%20Selection.ipynb)
        * [and the DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/catfish.csv)
 4. **Stock Trading** 
-   * [Simple buy and sell based on previous days](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) a simple stategy
+   * [Simple buy and sell based on previous days](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) a simple strategy
+   * How do I choose a stock 
+       * [3 criteria time return and vol](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Investing.ipynb)  
  
 
