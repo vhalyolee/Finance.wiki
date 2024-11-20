@@ -36,6 +36,7 @@
    *  Criteria to choose the model **AIC** or **BIC** that fit the TS AIC = 2 K - 2 Liklihood and BIC = ln (#n samples) K - 2 L
        * [Example](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Model%20Selection.ipynb)
        * [and the DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/catfish.csv)
+   * [Anomaly detection](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Anomaly%20Detection.ipynb) in a TS using for example std of the seasonal points and then when you know for example which month take one at the time to know the exact one
 4. **Stock Trading** 
    * [Simple buy and sell based on previous days](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) a simple strategy
    * How do I choose a stock 
