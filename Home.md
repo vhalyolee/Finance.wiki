@@ -8,6 +8,7 @@
       * and improve the training speed of machine learning models.
    * Realistic [Demonstration of PCA](https://www.coursera.org/learn/pca-machine-learning/ungradedLab/imI7m/optional-demonstrations-of-pca/lab?path=%2Fnotebooks%2Fweek4_pca_demonstration.ipynb)
 2. ### Time Series
+   * [Example code of data cleaning](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Time%20Series%20Data%20Preprocessing.ipynb) before analysing the [DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/ice_cream_vs_heater.csv)
    * [Example ](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Time%20Series%20Data.ipynb) of cleaning and calculating **ACF** and **PACF** 
    * [Here](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Augmented%20Dickey-Fuller%20Test.ipynb) you find code for Augmented Dickey-Fuller Test 
    * [Example of MA analysis](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/MA%20Model.ipynb) code and [an example for ARMA model ](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/ARMA%20Model.ipynb)
