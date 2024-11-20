@@ -20,5 +20,8 @@
          *  If we want to do a few variables at the same time since they correlate with their time series we use ** VAR model ** and an example [VAR](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/VAR%20Model.ipynb) and [Here is DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/ice_cream_vs_heater.csv) used
    * [Granger Causality](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Granger%20Causality.ipynb) is used for the case that one TS causes the other 
    * How to take an arbitrary TS and do some transformation to include a stationary model and then build a model for that transformed TS then do the predictions and undo the transformations to get forecasts for the original TS [code in python](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Undo%20Stationary%20Transformations.ipynb) and the [DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/original_series.csv) used for it
-
+   *  Criteria to choose the model ** AIC ** or ** BIC ** that fit the TS AIC = 2 K - 2 Liklihood and BIC = ln (#n samples) K - 2 L
+       * [Example](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Model%20Selection.ipynb)
+       * [and the DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/catfish.csv)
+ 
 
