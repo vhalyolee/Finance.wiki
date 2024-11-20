@@ -11,6 +11,7 @@
    * [Example ](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Time%20Series%20Data.ipynb) of cleaning and calculating **ACF** and **PACF** 
    * [Here](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Augmented%20Dickey-Fuller%20Test.ipynb) you find code for Augmented Dickey-Fuller Test 
    * [Example of MA analysis](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/MA%20Model.ipynb) code and [an example for ARMA model ](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/ARMA%20Model.ipynb)
-      *  Here is a [Video](https://www.youtube.com/watch?v=Vyr5dthe-2s&list=PLvcbYUQ5t0UHOLnBzl46_Q6QKtFgfMGc3&index=19) that shows how to use ARAM for stock forecasting and [code](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) for stock forecasting
+      *  Here is a [Video](https://www.youtube.com/watch?v=Vyr5dthe-2s&list=PLvcbYUQ5t0UHOLnBzl46_Q6QKtFgfMGc3&index=19) that shows how to use ARAM for stock forecasting and [code](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) for stock forecasting.
+      * [SARIMA](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbmNreko5dktvbzRpSTZDVmhhUEFBbi1FVkNrUXxBQ3Jtc0trZlpOb2IzUnROXzAwSnYtR2RheEw0S2FQRTQxUXpQNHhsX3NOYmZ4a0prUXJjR3VJMGY2Z2RoQ3Z2QTIyZ1FUQURYaUdhNkVXZFR4aTl2V21rcEgtT2VaTm9wcWNMVWV4ZERFbERHZnpnQ2g4SHdnNA&q=https%3A%2F%2Fgithub.com%2Fritvikmath%2FTime-Series-Analysis%2Fblob%2Fmaster%2FSARIMA%2520Model.ipynb&v=Al8m6K_stfA) model include seasonality which is periodicity within a year not more 
 
 
