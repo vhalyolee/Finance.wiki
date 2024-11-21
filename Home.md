@@ -42,5 +42,6 @@
    * [Simple buy and sell based on previous days](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) a simple strategy
    * How do I choose a stock 
        * [3 criteria time return and vol](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Investing.ipynb)  
+   * [Backtesting ](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Backtesting.ipynb)
  
 
