@@ -45,9 +45,8 @@
    * [Backtesting ](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Backtesting.ipynb)
 5. Monte Carlo Method
    * Inverse Sampling
-   * Accept/Reject
-   * Metropolis Hesting
+   * Metropolis Hesting and Acc/Reject [Example code for both Acc/Rej and Metropolis  Hesting](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/MCMC%20Experiments.ipynb)
    * MCMC
-   * Gibbs  
+   *[Gibbs Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Gibbs%20Sampling%20Code.ipynb)
  
 
