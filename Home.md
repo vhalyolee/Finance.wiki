@@ -2,6 +2,8 @@
 
 
 
+*  An interesting person to follow is [Nick  Higham](https://nhigham.com/popular-posts/) he contributed largely to [NAG](https://support.nag.com/numeric/nl/nagdoc_24/nagdoc_fl24/html/frontmatter/manconts.html)
+
 0. **How to get ticker data**
 
     * import yfinance as yf
