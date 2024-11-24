@@ -52,6 +52,8 @@
    * [01_Building_Strategy_Trend_Detection](https://colab.research.google.com/drive/1OWIenPEEIP0qbnMhShT_bDivMBOR0APP)
    * [MaxDrawDown](https://colab.research.google.com/drive/1GqFdVtdMy0t9RPzyH0DZr-IuCf3xo4Nz#scrollTo=incC8MLONxxy)
    * [IntradayMomentum_Polygon.](https://colab.research.google.com/drive/1WWINy83nmAMV4t88SAB5am6yhBI3Nneb)
+   * [GasETF](https://colab.research.google.com/drive/1Ln3W7fb14F0-qn4BuNRT5fctapKfrEey#scrollTo=HqTgnOupNKXs&uniqifier=1)
+   * [Copy of Stock Market Analysis Project SOLUTIONS](https://colab.research.google.com/drive/1tUuvABP2ve_s3sxojWu_1N37w3t8HHBj)
 5. Monte Carlo Method
    * Inverse Sampling
    * Metropolis Hesting and Acc/Reject [Example code for both Acc/Rej and Metropolis  Hesting](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/MCMC%20Experiments.ipynb)
