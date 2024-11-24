@@ -45,6 +45,7 @@
    * How do I choose a stock 
        * [3 criteria time return and vol](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Investing.ipynb)  
    * [Backtesting ](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Backtesting.ipynb)
+   * [IntraDay_MeanReversion](https://colab.research.google.com/drive/1Zw5o_WcEtyl7ggrctt8sr8_DLQZZAOqE#scrollTo=AdiLKkfnXSHJ)
 5. Monte Carlo Method
    * Inverse Sampling
    * Metropolis Hesting and Acc/Reject [Example code for both Acc/Rej and Metropolis  Hesting](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/MCMC%20Experiments.ipynb)
