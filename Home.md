@@ -46,6 +46,12 @@
        * [3 criteria time return and vol](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Investing.ipynb)  
    * [Backtesting ](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Backtesting.ipynb)
    * [IntraDay_MeanReversion](https://colab.research.google.com/drive/1Zw5o_WcEtyl7ggrctt8sr8_DLQZZAOqE#scrollTo=AdiLKkfnXSHJ)
+   * [differentpartoftheday_corr_strategy](https://colab.research.google.com/drive/19UA4ipE9iVFOy9gS0Ni65CLPKiSx1g26#scrollTo=gmxzu951AFCI)
+   * [differentpartoftheday_corr_strategy](https://colab.research.google.com/drive/19UA4ipE9iVFOy9gS0Ni65CLPKiSx1g26#scrollTo=7uQgKF8hJsiq)
+   * [Stock_Market_Analysis_V1](https://colab.research.google.com/drive/1Zfrhc3ula68-wxN6fwFxl6zvwNAY-NLr#scrollTo=VJ3OEdk7Xgo2)
+   * [01_Building_Strategy_Trend_Detection](https://colab.research.google.com/drive/1OWIenPEEIP0qbnMhShT_bDivMBOR0APP)
+   * [MaxDrawDown](https://colab.research.google.com/drive/1GqFdVtdMy0t9RPzyH0DZr-IuCf3xo4Nz#scrollTo=incC8MLONxxy)
+   * [IntradayMomentum_Polygon.](https://colab.research.google.com/drive/1WWINy83nmAMV4t88SAB5am6yhBI3Nneb)
 5. Monte Carlo Method
    * Inverse Sampling
    * Metropolis Hesting and Acc/Reject [Example code for both Acc/Rej and Metropolis  Hesting](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/MCMC%20Experiments.ipynb)
