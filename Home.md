@@ -32,9 +32,13 @@
    df = df.drop(columns='Date', errors='ignore') # errors='ignore' handles the case where 'Date' might not exist
 
    df.head()
-
-
    ```
+
+  ``` 
+  tickers = ['AAPL', 'MSFT']
+  data = yf.download(tickers, start='2021-01-01', end='2021-01-31', interval='1h')
+  ```
+
 
 
 
