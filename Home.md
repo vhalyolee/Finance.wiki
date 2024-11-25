@@ -69,6 +69,35 @@
    * [Anomaly detection](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Anomaly%20Detection.ipynb) in a TS using for example std of the seasonal points and then when you know for example which month take one at the time to know the exact one
    * [Bayesian Time Series](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Bayesian%20Time%20Series.ipynb)
 4. **Stock Trading** 
+
+```
+import yfinance as yf
+
+# Retrieve historical data for a specific ticker
+data = yf.download("AAPL", start="2020-01-01", end="2023-01-01")
+
+# Calculate moving averages
+data['50_MA'] = data['Close'].rolling(window=50).mean()
+data['200_MA'] = data['Close'].rolling(window=200).mean()
+
+# Define buy and sell signals
+buy_signal = (data['50_MA'] > data['200_MA'])
+sell_signal = (data['50_MA'] < data['200_MA'])
+
+
+import numpy as np
+
+# Initialize signal column
+data['Signal'] = np.where(buy_signal, 1, 0)
+
+# Calculate strategy returns
+data['Strategy_Returns'] = data['Signal'].shift(1) * data['Close'].pct_change()
+
+# Calculate cumulative returns
+cumulative_returns = (1 + data['Strategy_Returns']).cumprod() - 1
+
+```
+
    * [Simple buy and sell based on previous days](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) a simple strategy
    * How do I choose a stock 
        * [3 criteria time return and vol](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Investing.ipynb)  
