@@ -6,13 +6,37 @@
 
 0. **How to get ticker data**
 
-    * import yfinance as yf
+    ``` 
+    import yfinance as yf
+    from datetime import datetime
+    import pandas as pd
 
-    * tickerSymbol = "GOOG"
+    tickerSymbol = "GOOG"
+    tdata = yf.ticker(tickerSymbol)
+    tdf = tdata.history("1d",startDate="2010-1-1" ,endDate="1020-1-1")
+   ```
+   * Or if we want to download a few tickers at once here is an example code
+    
+   ```
+   start = pd.to_datetime('2020-01-01')
+   end   = pd.to_datetime('today')
+   tickerSymbol =  "TSLA AAPL".split(" ")
+   Stocks = yf.download(tickerSymbol, start, end)
 
-    * tdata = yf.ticker(tickerSymbol)
+   df= round(Stocks['Adj Close'],2)
+   df = df.reset_index()  
+   df['date_only'] = df['Date'].dt.date
+   df = df.set_index('date_only')
 
-    * tdf = tdata.history("1d",startDate="2010-1-1" ,endDate="1020-1-1")
+   # Removing the 'Date' column
+   df = df.drop(columns='Date', errors='ignore') # errors='ignore' handles the case where 'Date' might not exist
+
+   df.head()
+
+
+   ```
+
+
 
 
 1. ### PCA
