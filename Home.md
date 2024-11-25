@@ -21,7 +21,7 @@
    start = pd.to_datetime('2020-01-01')
    end   = pd.to_datetime('today')
    tickerSymbol =  "TSLA AAPL".split(" ")
-   Stocks = yf.download(tickerSymbol, start, end)
+   Stocks = yf.download(tickerSymbol, start, end, interval="1d")
 
    df= round(Stocks['Adj Close'],2)
    df = df.reset_index()  
