@@ -3,6 +3,18 @@
 
 
 *  An interesting person to follow is [Nick  Higham](https://nhigham.com/popular-posts/) he contributed largely to [NAG](https://support.nag.com/numeric/nl/nagdoc_24/nagdoc_fl24/html/frontmatter/manconts.html)
+**How to load data in collab from Google Drive**
+  *  The easiest way for me is 
+   * upload the file to Google Drive
+   * share the file to be public
+   * take the id of the file and put in the URL
+
+```
+url = 'https://drive.google.com/uc?id= **1dJuzkpyUaaWMQZFImtPZaRCYb1DjJejY** &export=download'
+df = pd.read_csv(url)
+
+```
+
 
 0. **How to get ticker data**
 
