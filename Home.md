@@ -136,3 +136,6 @@ df = pd.read_csv(url)
    * [Seaborn visualization](https://colab.research.google.com/drive/1uh0f9eVmvF9VTmSGm-SyRNrTheP4kFYN)
    * [Pandas Visualization](https://colab.research.google.com/drive/1FcPtxN8jMQ09I2vClg9azFx3PuPewjmI)
    * [Time Series](https://colab.research.google.com/drive/1g5b4uFHZA1RTHo-Klkz9gXydB0esGVXX)
+
+7. ML
+   * Linear Regression 
