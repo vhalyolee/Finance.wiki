@@ -138,4 +138,4 @@ df = pd.read_csv(url)
    * [Time Series](https://colab.research.google.com/drive/1g5b4uFHZA1RTHo-Klkz9gXydB0esGVXX)
 
 7. ML
-   * Linear Regression 
+   * [Linear Regression](https://colab.research.google.com/drive/1YLZC2JRu4QrRa09-0ElSEc52pgnvOSo3#scrollTo=9Kp3Ka8Fy_5N) example using sklearn.linear_model
