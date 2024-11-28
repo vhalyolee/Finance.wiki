@@ -139,3 +139,5 @@ df = pd.read_csv(url)
 
 7. ML
    * [Linear Regression](https://colab.research.google.com/drive/1YLZC2JRu4QrRa09-0ElSEc52pgnvOSo3#scrollTo=9Kp3Ka8Fy_5N) example using sklearn.linear_model
+   * [Polynomial Regression](https://colab.research.google.com/drive/1zPTGq9HtbYZpYu2MOUJPvFLfMoDaXEcU) using CV not only to test to evaluate the model but also to tune the hyper par in this case the degree of the polynomial
+
