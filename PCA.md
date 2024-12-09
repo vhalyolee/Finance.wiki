@@ -11,7 +11,6 @@
 
 ### Example of PCA code:
 
-'''
 def PCA(X, num_components):
 
     """
@@ -64,4 +63,3 @@ _to the reconstructed data_
     reconst = ((P@X_normalized.T).T )+ mean (Dont understand why its X@PT and not XT@P )
     return reconst, mean, principal_vals, principal_components
 
-'''
