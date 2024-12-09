@@ -63,12 +63,8 @@ df = pd.read_csv(url)
 
 3. [Stock Trading](https://github.com/vhalyolee/Finance/wiki/Stock-Trading)
   
-5. Monte Carlo Method
-   * Inverse Sampling
-   * Metropolis Hesting and Acc/Reject [Example code for both Acc/Rej and Metropolis  Hesting](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/MCMC%20Experiments.ipynb)
-   * MCMC
-   * [Gibbs Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Gibbs%20Sampling%20Code.ipynb)
-   * [Thomson Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Thompson%20Sampling.ipynb) 
+5. [Monte Carlo methods](https://github.com/vhalyolee/Finance/wiki/Monte-Carlo-Methods)
+   
 
 6. [Python Howto Page](https://github.com/vhalyolee/Finance/wiki/Python-Howto)
   
