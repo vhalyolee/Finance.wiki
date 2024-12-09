@@ -57,21 +57,11 @@ df = pd.read_csv(url)
 1. How to clean data
    * Example of [NYC property sales. data cleanup ](https://colab.research.google.com/drive/1gwqEr3tuW0MMT2CqY00z6-EExreopg1D#scrollTo=2UGoDx3oSVRf) or [wage data](https://colab.research.google.com/drive/1iaeCwcO2l9OYO5YgdXmkOW5IO9QD1J7M#scrollTo=wUwBwQLHr3-j) 
 
-1. ### PCA
+1.  [PCA](https://github.com/vhalyolee/Finance/wiki/PCA)
 
-   * [PCA](https://github.com/vhalyolee/Finance/wiki/PCA)
+2. [Time Series](https://github.com/vhalyolee/Finance/wiki/Time-Series)
 
-
-
-
-
-2. ### Time Series
-   
-[Time Series](https://github.com/vhalyolee/Finance/wiki/Time-Series)
-
-4. **Stock Trading** 
-
-[Stock Trading](https://github.com/vhalyolee/Finance/wiki/Stock-Trading)
+3. [Stock Trading](https://github.com/vhalyolee/Finance/wiki/Stock-Trading)
   
 5. Monte Carlo Method
    * Inverse Sampling
