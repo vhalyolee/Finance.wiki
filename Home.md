@@ -67,7 +67,7 @@ df = pd.read_csv(url)
 
 2. ### Time Series
    
-
+[Time Series](https://github.com/vhalyolee/Finance/wiki/Time-Series)
 
 4. **Stock Trading** 
    * Example of simple strategy
