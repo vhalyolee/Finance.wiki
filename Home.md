@@ -66,23 +66,9 @@ df = pd.read_csv(url)
 
 
 2. ### Time Series
-   * [Example code of data cleaning](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Time%20Series%20Data%20Preprocessing.ipynb) before analysing the [DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/ice_cream_vs_heater.csv)
-   * [Example ](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Time%20Series%20Data.ipynb) of cleaning and calculating **ACF** and **PACF** 
-   * [Here](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Augmented%20Dickey-Fuller%20Test.ipynb) you find code for Augmented Dickey-Fuller Test 
-   * [Example of MA analysis](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/MA%20Model.ipynb) code and [an example for ARMA model ](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/ARMA%20Model.ipynb)
-      *  Here is a [Video](https://www.youtube.com/watch?v=Vyr5dthe-2s&list=PLvcbYUQ5t0UHOLnBzl46_Q6QKtFgfMGc3&index=19) that shows how to use ARAM for stock forecasting and [code](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Stock%20Forecasting.ipynb) for stock forecasting.
-      * [SARIMA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/SARIMA%20Model.ipynb) model include seasonality which is periodicity within a year not more 
-      * [GARCH](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/GARCH%20Model.ipynb) model is a **Generalized Auto Regression model** that takes into account not only the value of the time series from last time period but also the volatility from the previous time period the results are a model that is less bursty 
-         * The point of GARCH and ARCH is to predict the volatility in future time series
-         * [Here](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/GARCH%20Stock%20Modeling.ipynb) is an example of GRACH model for stock forecasting
-         *  If we want to do a few variables at the same time since they correlate with their time series we use ** VAR model ** and an example [VAR](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/VAR%20Model.ipynb) and [Here is DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/ice_cream_vs_heater.csv) used
-   * [Granger Causality](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Granger%20Causality.ipynb) is used for the case that one TS causes the other 
-   * How to take an arbitrary TS and do some transformation to include a stationary model and then build a model for that transformed TS then do the predictions and undo the transformations to get forecasts for the original TS [code in python](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Undo%20Stationary%20Transformations.ipynb) and the [DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/original_series.csv) used for it
-   *  Criteria to choose the model **AIC** or **BIC** that fit the TS AIC = 2 K - 2 Liklihood and BIC = ln (#n samples) K - 2 L
-       * [Example](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Model%20Selection.ipynb)
-       * [and the DATA](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/catfish.csv)
-   * [Anomaly detection](https://github.com/ritvikmath/Time-Series-Analysis/blob/master/Anomaly%20Detection.ipynb) in a TS using for example std of the seasonal points and then when you know for example which month take one at the time to know the exact one
-   * [Bayesian Time Series](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Bayesian%20Time%20Series.ipynb)
+   
+
+
 4. **Stock Trading** 
    * Example of simple strategy
 
