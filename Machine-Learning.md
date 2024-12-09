@@ -2,3 +2,4 @@
    * [Polynomial Regression](https://colab.research.google.com/drive/1zPTGq9HtbYZpYu2MOUJPvFLfMoDaXEcU) using CV not only to test to evaluate the model but also to tune the hyper par, in this case, the degree of the polynomial
    * [Regularization: Penalized regression](https://colab.research.google.com/drive/1OLqhTqjghHCP81vMd3z3YAzf84mI2RFl#scrollTo=cye_A3AJpVzr) using  the 3 types of regularization Ridge LASSO and the Elastic Net regression [including training the hyper par with CV](https://colab.research.google.com/drive/14LArxO4kfLrtg_vNPH0qkf1IjaUjo-xW#scrollTo=l6PEUKSqDDET)
    * [Logistic Regression](https://colab.research.google.com/drive/1D5c7jCP_ZO6xJScHsCZMDByLNAdauuX7#scrollTo=oHY4SBM9NUYx)
+   * [KNN Clasification](https://colab.research.google.com/drive/1Ik5FP1S-vxfu9C306J10MZAzh2wD8ZO5#scrollTo=-1VgfmYTzjEY)  and [KNN Regression](https://colab.research.google.com/drive/1fulfr_84zaD_tODv6iPY6HJcZnYLlyf9)
