@@ -1,1 +1,8 @@
-awesom
+Monte Carlo Method
+   * Inverse Sampling
+   * Metropolis Hesting and Acc/Reject [Example code for both Acc/Rej and Metropolis  Hesting](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/MCMC%20Experiments.ipynb)
+   * MCMC
+   * [Gibbs Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Gibbs%20Sampling%20Code.ipynb)
+   * [Thomson Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Thompson%20Sampling.ipynb) 
+
+6. [Python Howto Page](https://github.com/vhalyolee/Finance/wiki/Python-Howto)
