@@ -54,8 +54,8 @@ df = pd.read_csv(url)
 
 
 
-1. How to clean data
-   * Example of [NYC property sales. data cleanup ](https://colab.research.google.com/drive/1gwqEr3tuW0MMT2CqY00z6-EExreopg1D#scrollTo=2UGoDx3oSVRf) or [wage data](https://colab.research.google.com/drive/1iaeCwcO2l9OYO5YgdXmkOW5IO9QD1J7M#scrollTo=wUwBwQLHr3-j) 
+** How to clean data **
+  Example of [NYC property sales. data cleanup ](https://colab.research.google.com/drive/1gwqEr3tuW0MMT2CqY00z6-EExreopg1D#scrollTo=2UGoDx3oSVRf) or [wage data](https://colab.research.google.com/drive/1iaeCwcO2l9OYO5YgdXmkOW5IO9QD1J7M#scrollTo=wUwBwQLHr3-j) 
 
 1.  [PCA](https://github.com/vhalyolee/Finance/wiki/PCA)
 
