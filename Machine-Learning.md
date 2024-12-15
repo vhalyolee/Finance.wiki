@@ -4,3 +4,4 @@
    * [Logistic Regression](https://colab.research.google.com/drive/1D5c7jCP_ZO6xJScHsCZMDByLNAdauuX7#scrollTo=oHY4SBM9NUYx)
    * [KNN Clasification](https://colab.research.google.com/drive/1Ik5FP1S-vxfu9C306J10MZAzh2wD8ZO5#scrollTo=-1VgfmYTzjEY)  and [KNN Regression](https://colab.research.google.com/drive/1fulfr_84zaD_tODv6iPY6HJcZnYLlyf9)
    * [SVM Classification ](https://colab.research.google.com/drive/1Se9ZVjOhcgWx9xF0eFCIc49zRM_ouiLC#scrollTo=AQ6bFEisCLZS) and [SVM for Regression](https://colab.research.google.com/drive/1ex4PSePtx-T9dk0eHPfYacENz6yoNheY) [SVM summary](https://colab.research.google.com/drive/1jnpQpPJ3OX5s4S0G5_7wGhQZ2o3mH085)
+   * [Decision Tree Classifiction](https://colab.research.google.com/drive/15m2w6vWSDrub6oOd91sBlyhW7wiu86iW#scrollTo=UlTokwruyNxG) and [Decision Tree Regression](https://colab.research.google.com/drive/15m2w6vWSDrub6oOd91sBlyhW7wiu86iW#scrollTo=UlTokwruyNxG)
