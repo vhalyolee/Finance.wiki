@@ -8,7 +8,10 @@
       * and improve the training speed of machine learning models.
    * Realistic [Demonstration of PCA](https://www.coursera.org/learn/pca-machine-learning/ungradedLab/imI7m/optional-demonstrations-of-pca/lab?path=%2Fnotebooks%2Fweek4_pca_demonstration.ipynb)
 
+   * 
 
+
+ 
 ### Example of PCA code:
 
 def PCA(X, num_components):
