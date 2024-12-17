@@ -8,7 +8,7 @@
       * and improve the training speed of machine learning models.
    * Realistic [Demonstration of PCA](https://www.coursera.org/learn/pca-machine-learning/ungradedLab/imI7m/optional-demonstrations-of-pca/lab?path=%2Fnotebooks%2Fweek4_pca_demonstration.ipynb)
 
-   * 
+   * PCA using a new MIT package [PCA()](https://colab.research.google.com/drive/1J8Hf1OpnHOOBcDvoMD7RLAHAITevpErr#scrollTo=DtQ-nbQbBzIc) and [PCA with SKlearn](https://colab.research.google.com/drive/1him6fUOJ_38kfhF6-ane9iHyZhBuNrM6#scrollTo=v9vo1MouF7RO) and last [PCA using a Kernel](https://colab.research.google.com/drive/1XWTtL3eotxgXoYP1XlsCIvl85GMf61uz#scrollTo=jLS2pjjXGpR7)
 
 
  
