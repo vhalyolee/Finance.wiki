@@ -10,6 +10,6 @@ Python crash course
 
 Simple reoccurring commands:
 
-   '''
+``` 
    print(f"Maximum subarray sum: {max_sum}")
-   '''
+```
