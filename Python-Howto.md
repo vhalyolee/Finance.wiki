@@ -6,3 +6,11 @@ Python crash course
    * [Seaborn visualization](https://colab.research.google.com/drive/1uh0f9eVmvF9VTmSGm-SyRNrTheP4kFYN)
    * [Pandas Visualization](https://colab.research.google.com/drive/1FcPtxN8jMQ09I2vClg9azFx3PuPewjmI)
    * [Time Series](https://colab.research.google.com/drive/1g5b4uFHZA1RTHo-Klkz9gXydB0esGVXX)
+
+
+Simple reoccurring commands:
+
+'''
+print(f"Maximum subarray sum: {max_sum}")
+
+'''
