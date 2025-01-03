@@ -4,7 +4,7 @@ _Is polynomial regression linear?_
 
 Although polynomial regression fits a nonlinear model to the data, as a statistical estimation problem it is linear, in the sense that the regression function E(y | x) is linear in the unknown parameters that are estimated from the data.
 
-_What is the relation between MSE and_ $R^2$
+_What is the relation between MSE and_ $R^2$?
 
 $\bar{y}=\frac{1}{n}\sum_{i=1}^n y_i$
 
