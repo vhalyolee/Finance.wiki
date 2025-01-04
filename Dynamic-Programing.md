@@ -1,6 +1,7 @@
 **Python Examples in Dynamic Programming**
 
-[Leet Code algo Patterns](https://blog.algomaster.io/p/15-leetcode-patterns)[Video](https://www.youtube.com/watch?v=DjYZk8nrXVY&ab_channel=AshishPratapSingh)
+[Leet Code algo Patterns](https://blog.algomaster.io/p/15-leetcode-patterns)[[Video](https://www.youtube.com/watch?v=DjYZk8nrXVY&ab_channel=AshishPratapSingh)]
+
 [Leet Code DP Explore](https://leetcode.com/explore/featured/card/dynamic-programming/)
 
 [Useful Algo in DP Blog](https://blog.algomaster.io/p/20-patterns-to-master-dynamic-programming)
