@@ -21,6 +21,6 @@
 _There are four collection data types in the Python programming language:_
 
 1. [List](https://www.w3schools.com/python/python_lists.asp) is a collection which is ordered and changeable. Allows duplicate members.
-2. Tuple is a collection that is ordered and is unchangeable. Allows duplicate members.
+2. [Tuple](https://www.w3schools.com/python/python_tuples.asp) is a collection that is ordered and is unchangeable. Allows duplicate members.
 3. [Set](https://www.w3schools.com/python/python_sets.asp) is a collection which is unordered, unchangeable*, and unindexed. No duplicate members.
 4. [Dictionary](https://www.w3schools.com/python/python_dictionaries.asp) is a collection that was ordered** and is changeable. No duplicate members.
