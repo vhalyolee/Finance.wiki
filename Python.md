@@ -1,6 +1,11 @@
 **Python Examples and Tips**
 
 [C++ Tutorial](https://cplusplus.com/doc/tutorial/)
+
+[c++](https://cplusplus.com/)
+
+[c++ Reference](https://en.cppreference.com/w/)
+
 [Python Tutorial](https://www.w3schools.com/python/default.asp)
 
 [Datetime Object](https://docs.python.org/3/library/datetime.html)
