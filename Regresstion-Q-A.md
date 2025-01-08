@@ -27,6 +27,8 @@ $R^2 = 1 - {RES_{\rm exp}\over RES_{\rm tot}}=  1 - {n*MSE\over RES_{\rm tot}}$
 
 **T test**
 
+[T Test](https://www.geeksforgeeks.org/t-test-in-statistics/)
+
 A one-sample Student's t-test is a [location test](https://en.wikipedia.org/wiki/Location_test) of whether the mean of a population has a value specified in a [null hypothesis](https://en.wikipedia.org/wiki/Null_hypothesis). I
 
 $t = \frac{\bar{x} - \mu_0}{s/\sqrt{n}}$
