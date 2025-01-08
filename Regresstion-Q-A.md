@@ -16,6 +16,17 @@ $RES_\text{res}=\sum_i (y_i -  \hat{y_i})^2=\sum_i e_i^2\$
 
 $RES_\text{tot}=\sum_i (y_i - \bar{y})^2$
 
+
+
+
 ${MSE}=\frac{1}{n} \sum_{i=1}^n \left(Y_i-\hat{Y_i}\right)^2$
 
 $R^2 = 1 - {RES_{\rm exp}\over RES_{\rm tot}}=  1 - {n*MSE\over RES_{\rm tot}}$
+
+
+
+**T test**
+
+A one-sample Student's t-test is a [location test](https://en.wikipedia.org/wiki/Location_test) of whether the mean of a population has a value specified in a [null hypothesis](https://en.wikipedia.org/wiki/Null_hypothesis). I
+
+$t = \frac{\bar{x} - \mu_0}{s/\sqrt{n}}$
