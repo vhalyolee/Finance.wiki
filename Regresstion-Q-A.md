@@ -12,7 +12,7 @@ _What is the relation between MSE and_ $R^2$?
 
 $\bar{y}=\frac{1}{n}\sum_{i=1}^n y_i$
 
-$RES_\text{res}=\sum_i (y_i -  \hat{y_i})^2=\sum_i e_i^2\$
+$RES_\text{res}=\sum_i (y_i - \hat{y_i})^2=\sum_i e_i^2\ $
 
 $RES_\text{tot}=\sum_i (y_i - \bar{y})^2$
 
@@ -37,6 +37,8 @@ $t = \frac{\bar{x} - \mu_0}{s/\sqrt{n}}$
 * **F Test**
 
 $F = \frac{\text{explained variance}}{\text{unexplained variance}} $
-$ F = \frac{\text{between-group variability}}{\text{within-group variability}}.$
+
+$F = \frac{\text{between-group variability}}{\text{within-group variability}} $
+
 
 [F test example with Python ](https://timeseriesreasoning.com/contents/f-test-for-regression-analysis/)
