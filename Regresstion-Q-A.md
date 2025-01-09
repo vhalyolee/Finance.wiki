@@ -41,4 +41,4 @@ $F = \frac{\text{explained variance}}{\text{unexplained variance}} $
 $F = \frac{\text{between-group variability}}{\text{within-group variability}} $
 
 
-[F test example with Python ](https://timeseriesreasoning.com/contents/f-test-for-regression-analysis/)
+[F test example with Python ](https://timeseriesreasoning.com/contents/f-test-for-regression-analysis/), [another explanation ](https://www.geeksforgeeks.org/f-test/)
