@@ -73,11 +73,26 @@ Inflated Standard Errors since the determinant is closer to zero than the
 the variance of beta is inflated
 
 
-3. Detecting Multicollinearity ?
+3. Detecting Multicollinearity?
 
 If it is full rank there is no zero eigenvalue 
 hence we diagonalize the correlation matrix 
-and look for eignvalues close to zero
+and look for eigenvalues close to zero
+
+4.  The assumption for OLS ?
+
+*  once you have a solution since there is no multicollinearity 
+we ask for the solution model to be Linear in the feature
+
+* E[\epsilon | X]=0
+
+$\epsilon$ is the true error of the model
+
+
+
+
+ 
+
 
 
 
