@@ -51,9 +51,9 @@ The columns of X are not linearly independent
 if we have multicollinearity then the matrix 
 $X_{nxp}$ is which is mapping from $R^p$ to $R^n$
 has an image that had dimension at max $p-1$
-Hence the $X^'X$ will map to a Dim which also $p-1$
+Hence the $X^{'}X$ will map to a Dim which also $p-1$
 
-$X$ is not full rank hence $X^'X$ is not full rank hence
+$X$ is not full rank hence $X^{p}X$ is not full rank hence
 not invertible 
 
 The rank of (AB) = min {Rank A , Rank B}
@@ -79,16 +79,45 @@ If it is full rank there is no zero eigenvalue
 hence we diagonalize the correlation matrix 
 and look for eigenvalues close to zero
 
-4.  The assumption for OLS ?
+4.  The assumption for OLS?
 
 *  once you have a solution since there is no multicollinearity 
 we ask for the solution model to be Linear in the feature
 
-* E[\epsilon | X]=0
+
+*  $y=  X_{1xp}  \beta + \epsilon$
+
+connect to OLS 
+
+$E[Y|X] = X_{1xp}  \beta$
+
+Law of Large numbers
+
+we can do that by repeating the experiment
+we will get an unbiased estimate of $\beta$
+
+and the other way is adding more measurements
+
+**Mean minimize Expected square error** 
+if true for mean also true conditional mean so min conditional expected square error Y|X 
+
+$\epsilon * \epsilon  = ( Y - \hat{y})^2$
+
+
+If we are interested in $E[Y|X] = X_{1xp}  \beta$
+
+
+
+we are interested in minimizing the 
+Expected of the error of Y given X
+
+
+ 
+* E[ $\epsilon$ | X]=0
 
 $\epsilon$ is the true error of the model
 
-
+* Var[ $\epsilon$ | X] $= \sigma^2$
 
 
  
