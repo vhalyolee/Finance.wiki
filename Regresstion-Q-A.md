@@ -42,3 +42,52 @@ $F = \frac{\text{between-group variability}}{\text{within-group variability}} $
 
 
 [F test example with Python ](https://timeseriesreasoning.com/contents/f-test-for-regression-analysis/), [another explanation ](https://www.geeksforgeeks.org/f-test/)
+
+
+1. what is multi-colinearity?
+
+The columns of X are not linearly independent 
+
+if we have multicollinearity then the matrix 
+$X_{nxp}$ is which is mapping from $R^p$ to $R^n$
+has an image that had dimension at max $p-1$
+Hence the $X^'X$ will map to a Dim which also $p-1$
+
+$X$ is not full rank hence $X^'X$ is not full rank hence
+not invertible 
+
+The rank of (AB) = min {Rank A , Rank B}
+
+2. What is multicollinearity and how can it affect a regression model?
+
+if the col are linearly dependent than it is degenerate and no solution for beta
+
+if the smallest eign-value of normalized PCA of the correlations matrix is close to zero
+it is suggesting issues relating to multi-colinearity
+ 
+The columns of X are not linearly independent 
+
+The problem will lead to 
+Unstable Coefficients or estimations of the  Coefficients and
+Inflated Standard Errors since the determinant is closer to zero than the 
+the variance of beta is inflated
+
+
+3. Detecting Multicollinearity ?
+
+If it is full rank there is no zero eigenvalue 
+hence we diagonalize the correlation matrix 
+and look for eignvalues close to zero
+
+
+
+
+
+
+
+
+
+
+
+
+
