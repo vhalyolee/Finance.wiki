@@ -4,6 +4,10 @@
 
 [T-NSE Dim reduction](https://www.geeksforgeeks.org/ml-t-distributed-stochastic-neighbor-embedding-t-sne-algorithm/)
 
+
+*  **AIC BIC **
+[AIC BIC explanations](https://fastercapital.com/content/Bayesian-Information-Criterion--BIC---AIC-vs-BIC--Navigating-the-Waters-of-Statistical-Criteria.html)
+
 * _Is polynomial regression linear?_
 
 Although polynomial regression fits a nonlinear model to the data, as a statistical estimation problem it is linear, in the sense that the regression function E(y | x) is linear in the unknown parameters that are estimated from the data.
