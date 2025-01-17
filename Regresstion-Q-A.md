@@ -5,7 +5,7 @@
 [T-NSE Dim reduction](https://www.geeksforgeeks.org/ml-t-distributed-stochastic-neighbor-embedding-t-sne-algorithm/)
 
 
-*  **AIC BIC **
+*  **AIC BIC**
 [AIC BIC explanations](https://fastercapital.com/content/Bayesian-Information-Criterion--BIC---AIC-vs-BIC--Navigating-the-Waters-of-Statistical-Criteria.html)
 
 * _Is polynomial regression linear?_
