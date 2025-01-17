@@ -1,6 +1,6 @@
 **Questions and Answers regarding Regression**
 
-[QA examples](https://github.com/Devinterview-io/linear-regression-interview-questions)
+[QA examples](https://github.com/Devinterview-io/linear-regression-interview-questions),[70 Q/A](https://devinterview.io/questions/machine-learning-and-data-science/linear-regression-interview-questions/)
 
 [T-NSE Dim reduction](https://www.geeksforgeeks.org/ml-t-distributed-stochastic-neighbor-embedding-t-sne-algorithm/)
 
