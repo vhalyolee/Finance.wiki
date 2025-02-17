@@ -10,4 +10,4 @@
 
 * [Makov Chains](https://www.stat.auckland.ac.nz/~fewster/325/notes/ch8.pdf)
 * [Markov steady states](https://www.stat.auckland.ac.nz/~fewster/325/notes/ch9.pdf)
-* [Hidden Markov Model a quick course including ELM Algo ](https://www.youtube.com/watch?v=J_y5hx_ySCg&list=PLix7MmR3doRo3NGNzrq48FItR3TDyuLCo&index=1&ab_channel=djp3)
+* [Hidden Markov Model a quick course including ELM Algo ](https://www.youtube.com/watch?v=J_y5hx_ySCg&list=PLix7MmR3doRo3NGNzrq48FItR3TDyuLCo&index=1&ab_channel=djp3), [HMM simple exaplation](https://www.youtube.com/watch?v=i3AkTO9HLXo&list=PLM8wYQRetTxBkdvBtz-gw8b9lcVkdXQKV&ab_channel=NormalizedNerd)
