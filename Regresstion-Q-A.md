@@ -1,9 +1,10 @@
 **Questions and Answers regarding Regression**
 
-[QA examples](https://github.com/Devinterview-io/linear-regression-interview-questions),[70 Q/A](https://devinterview.io/questions/machine-learning-and-data-science/linear-regression-interview-questions/)
+* [QA examples](https://github.com/Devinterview-io/linear-regression-interview-questions),[70 Q/A](https://devinterview.io/questions/machine-learning-and-data-science/linear-regression-interview-questions/)
 
-[T-NSE Dim reduction](https://www.geeksforgeeks.org/ml-t-distributed-stochastic-neighbor-embedding-t-sne-algorithm/)
+* [T-NSE Dim reduction](https://www.geeksforgeeks.org/ml-t-distributed-stochastic-neighbor-embedding-t-sne-algorithm/)
 
+* [Penn State Applied Regression](https://online.stat.psu.edu/stat462/node/120/)
 
 *  **AIC BIC**
 [AIC BIC explanations](https://fastercapital.com/content/Bayesian-Information-Criterion--BIC---AIC-vs-BIC--Navigating-the-Waters-of-Statistical-Criteria.html)
