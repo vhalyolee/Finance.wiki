@@ -7,3 +7,4 @@ Monte Carlo Method
    * [Thomson Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Thompson%20Sampling.ipynb) 
    * [Box Muller](https://www.statisticshowto.com/box-muller-transform-simple-definition/)
 6. [Python Howto Page](https://github.com/vhalyolee/Finance/wiki/Python-Howto)
+   [Randomized Algorithms and Probabilistic Analysis](https://web.stanford.edu/class/archive/cs/cs265/cs265.1212/index.html)* 
