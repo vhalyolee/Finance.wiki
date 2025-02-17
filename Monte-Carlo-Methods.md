@@ -1,7 +1,8 @@
 Monte Carlo Method
    * Inverse Sampling
-   * Metropolis Hesting and Acc/Reject [Example code for both Acc/Rej and Metropolis  Hesting]
-(https://github.com/ritvikmath/YouTubeVideoCode/blob/main/MCMC%20Experiments.ipynb), [explanation fo MH](https://kkhauser.web.illinois.edu/teaching/notes/MetropolisExplanation.pdf)
+   * Metropolis Hesting and Acc/Reject [Example code for both Acc/Rej and Metropolis  Hesting](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/MCMC%20Experiments.ipynb), 
+   * [Proof for acc/rej](https://pages.stat.wisc.edu/~mchung/teaching/stat471/lecture03.pdf)
+   * [explanation fo MH](https://kkhauser.web.illinois.edu/teaching/notes/MetropolisExplanation.pdf)
    * MCMC
    * [Gibbs Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Gibbs%20Sampling%20Code.ipynb)
    * [Thomson Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Thompson%20Sampling.ipynb) 
