@@ -1,6 +1,7 @@
 **Questions and Answers regarding Regression**
 
-* [MIT mathematic in Finance](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/mit18_s096f13_lecnote6/)
+* [[Topics in Mathematics with Applications in Finance](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/) ]
+
 
 * [QA examples](https://github.com/Devinterview-io/linear-regression-interview-questions),[70 Q/A](https://devinterview.io/questions/machine-learning-and-data-science/linear-regression-interview-questions/)
 
