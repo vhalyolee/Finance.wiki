@@ -11,3 +11,5 @@
 [Box Stacking 3D](https://www.youtube.com/watch?v=kLucR6-Q0GA&ab_channel=Techdose)
 
 [Buy and Sell Leet Code](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/editorial/)
+
+[Number of LIS youtube](https://www.youtube.com/watch?v=Tuc-rjJbsXU&ab_channel=NeetCode)
