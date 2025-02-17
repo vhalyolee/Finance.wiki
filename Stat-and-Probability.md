@@ -4,3 +4,5 @@
 [Demo of Ditributions](https://mathlets.org/mathlets/)
 
 [Introduction to Probability and Statistics MIT Bayes Excellent](https://openlearninglibrary.mit.edu/courses/course-v1:MITx+18.05r_10+2022_Summer/course/), [material](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/classes-reading-and-in-class-materials/), [Another Course](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/)
+
+[Full derivation of marginal and conditional normal distribution](https://www.youtube.com/watch?v=H9ETCyDx80g&ab_channel=MachineLearning%26Simulation)
