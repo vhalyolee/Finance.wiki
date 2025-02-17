@@ -13,3 +13,6 @@
 * [Hidden Markov Model a quick course including ELM Algo ](https://www.youtube.com/watch?v=J_y5hx_ySCg&list=PLix7MmR3doRo3NGNzrq48FItR3TDyuLCo&index=1&ab_channel=djp3), [HMM simple exaplation](https://www.youtube.com/watch?v=i3AkTO9HLXo&list=PLM8wYQRetTxBkdvBtz-gw8b9lcVkdXQKV&ab_channel=NormalizedNerd)
 
 * [Solution to 103 stat book of Sheldon Ross](https://www.studocu.com/row/document/university-of-gujrat/statistics/solution-manual-for-first-course-in-probability-by-sheldon-m-ross-john-l-z-lib/21061010/download/solution-manual-for-first-course-in-probability-by-sheldon-m-ross-john-l-z-lib.pdf), [site that help prepare for a stat test based on solutions from the book](https://www.studocu.com/row/studylist/statistics-30012025/7735158)
+
+
+* [3 Dice Probability](https://www.statology.org/3-dice-probability-chart/)
