@@ -5,5 +5,5 @@ Monte Carlo Method
    * MCMC
    * [Gibbs Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Gibbs%20Sampling%20Code.ipynb)
    * [Thomson Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Thompson%20Sampling.ipynb) 
-
+   * [Box Muller](https://www.statisticshowto.com/box-muller-transform-simple-definition/)
 6. [Python Howto Page](https://github.com/vhalyolee/Finance/wiki/Python-Howto)
