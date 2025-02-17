@@ -5,3 +5,4 @@
 
 * [Solving Recurrence Relations](https://math.libretexts.org/Courses/Saint_Mary's_College_Notre_Dame_IN/SMC%3A_MATH_339_-_Discrete_Mathematics_(Rohatgi)/Text/2%3A_Sequences/2.4%3A_Solving_Recurrence_Relations)
 * [How to divide polynimial](https://www.mathsisfun.com/algebra/polynomials-division-long.html)
+* [Generating Functions](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/aadb9105d1139c866272ca0425fc6440_MIT6_042JF10_chap12.pdf)
