@@ -16,5 +16,7 @@
 
 * [Bayes stat](https://www.fsb.miamioh.edu/lij14/400_slide_bs.pdf)
 
+* [Markov for single coin toss](https://kojinoshiba.com/probability/must-know-distributions/)
+
 
 * [3 Dice Probability](https://www.statology.org/3-dice-probability-chart/)
