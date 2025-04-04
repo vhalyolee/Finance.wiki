@@ -8,3 +8,4 @@
 * [Generating Functions](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/aadb9105d1139c866272ca0425fc6440_MIT6_042JF10_chap12.pdf)
 * [GramSchmidt](https://www.math.ucla.edu/~yanovsky/Teaching/Math151B/handouts/GramSchmidt.pdf),[GramSchmidt 2](https://www.math.ucla.edu/~yanovsky/Teaching/Math151B/handouts/GramSchmidt.pdf)
 * [Cosine and correlation](https://www.youtube.com/watch?v=xUE_OAPUBDo&ab_channel=MikeXCohen)
+* [Normal Byes](file:///Users/valeriehalyo/Desktop/Learning/BOOKS/Bayesreg.pdf)
