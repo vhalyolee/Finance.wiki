@@ -14,7 +14,7 @@
 
 * [Solution to 103 stat book of Sheldon Ross](https://www.studocu.com/row/document/university-of-gujrat/statistics/solution-manual-for-first-course-in-probability-by-sheldon-m-ross-john-l-z-lib/21061010/download/solution-manual-for-first-course-in-probability-by-sheldon-m-ross-john-l-z-lib.pdf), [site that help prepare for a stat test based on solutions from the book](https://www.studocu.com/row/studylist/statistics-30012025/7735158)
 
-* [Bayes stat](https://www.fsb.miamioh.edu/lij14/400_slide_bs.pdf)
+* [Bayes stat](https://www.fsb.miamioh.edu/lij14/400_slide_bs.pdf),[Bayesian Statistics Conjugate Prior](https://www.fsb.miamioh.edu/lij14/400_slide_bs.pdf)
 
 * [Markov for single coin toss](https://kojinoshiba.com/probability/must-know-distributions/)
 
