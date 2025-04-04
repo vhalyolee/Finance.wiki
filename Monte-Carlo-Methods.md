@@ -5,7 +5,7 @@ Monte Carlo Method
    * [explanation fo MH](https://kkhauser.web.illinois.edu/teaching/notes/MetropolisExplanation.pdf)
    * [youtube on samplings](https://www.youtube.com/@mathetal)
    * MCMC
-   * [Gibbs Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Gibbs%20Sampling%20Code.ipynb)
+   * [Gibbs Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Gibbs%20Sampling%20Code.ipynb),[Gibbs Sampling Python](https://numeryst.com/gibbs-sampling-an-introduction-with-python-implementation/)
    * [Thomson Sampling](https://github.com/ritvikmath/YouTubeVideoCode/blob/main/Thompson%20Sampling.ipynb) 
    * [Box Muller](https://www.statisticshowto.com/box-muller-transform-simple-definition/)
    * [Python Howto Page](https://github.com/vhalyolee/Finance/wiki/Python-Howto)
