@@ -16,6 +16,7 @@
 
 * [Bayes stat](https://www.fsb.miamioh.edu/lij14/400_slide_bs.pdf),[Bayesian Statistics Conjugate Prior](https://www.fsb.miamioh.edu/lij14/400_slide_bs.pdf)
 
+* [Multi Var Normal](file:///Users/valeriehalyo/Desktop/Learning/BOOKS/Bayesreg.pdf)
 * [Markov for single coin toss](https://kojinoshiba.com/probability/must-know-distributions/)
 
 
