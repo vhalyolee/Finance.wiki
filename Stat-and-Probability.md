@@ -24,3 +24,5 @@
 * [3 Dice Probability](https://www.statology.org/3-dice-probability-chart/)
 
 * [Gaussian Distribution](https://www.seas.upenn.edu/~cis520/papers/Bishop_2.3.pdf)
+
+* [Seeing Probability](https://seeing-theory.brown.edu/index.html#firstPage)
