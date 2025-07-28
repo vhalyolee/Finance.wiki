@@ -12,4 +12,8 @@
 
 [Buy and Sell Leet Code](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/editorial/)
 
+[Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/description/)
+
+[3573 Best Buy and Sell Long Short or Hold](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-v/description/)
+
 [Number of LIS youtube](https://www.youtube.com/watch?v=Tuc-rjJbsXU&ab_channel=NeetCode)
