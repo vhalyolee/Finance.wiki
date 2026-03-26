@@ -26,3 +26,5 @@
 * [Gaussian Distribution](https://www.seas.upenn.edu/~cis520/papers/Bishop_2.3.pdf)
 
 * [Seeing Probability](https://seeing-theory.brown.edu/index.html#firstPage)
+
+* [Expected number of numbers to exceed 1](https://xinweizhang.github.io/Sum-of-n-uniform-random-variables)
