@@ -1,5 +1,7 @@
 [Collections of python Q/A](https://devinterview.io/questions/machine-learning-and-data-science/pandas-interview-questions/)
 
+[Hacker Rank Stat questions](https://www.hackerrank.com/contests/intro-to-statistics/challenges)
+
 [Stat and Prob Q/A](https://openquant.co/)
 
 [Probability Q/A](https://openquant.co/questions)
