@@ -5,3 +5,5 @@
 [Probability Q/A](https://openquant.co/questions)
 
 [misc excel tutorial and others](https://www.youtube.com/@NEDLeducation)
+
+[Quant Guild HMM ..](https://quantguild.com/dashboard)
