@@ -8,4 +8,6 @@
 
 [Quant Guild HMM ](https://quantguild.com/dashboard)
 
-[2 Sigma Bike Data](https://citibikenyc.com/system-data)(https://github.com/buj201/two_sigma_challenge_final/blob/master/notebooks/3-buj201-modeling-demand.ipynb)
+[2 Sigma Bike Data](https://citibikenyc.com/system-data)
+
+[Example Analysis of the Bike data](https://github.com/buj201/two_sigma_challenge_final/blob/master/notebooks/3-buj201-modeling-demand.ipynb)
