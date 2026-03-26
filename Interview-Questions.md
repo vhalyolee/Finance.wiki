@@ -6,6 +6,8 @@
 
 [misc excel tutorial and others](https://www.youtube.com/@NEDLeducation)
 
+[PraHub Interview Questions[(https://prachub.com/interview-questions/solve-markov-ols-rotation-and-coin-toss-probability)
+
 [Quant Guild HMM ](https://quantguild.com/dashboard)
 
 [2 Sigma Bike Data](https://citibikenyc.com/system-data)
