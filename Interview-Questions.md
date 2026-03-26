@@ -7,3 +7,5 @@
 [misc excel tutorial and others](https://www.youtube.com/@NEDLeducation)
 
 [Quant Guild HMM ](https://quantguild.com/dashboard)
+
+[2 Sigma Bike Data](https://citibikenyc.com/system-data)
