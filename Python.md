@@ -20,6 +20,8 @@
 
 [Property for class](https://www.geeksforgeeks.org/python-property-function/)
 
+[Data Structures and Algorithms](https://leetcode.com/explore/interview/card/leetcodes-interview-crash-course-data-structures-and-algorithms/?vacRef=homebanner)
+
 _There are four collection data types in the Python programming language:_
 
 1. [List](https://www.w3schools.com/python/python_lists.asp) is a collection which is ordered and changeable. Allows duplicate members.
