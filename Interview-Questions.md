@@ -6,7 +6,7 @@
 
 [misc excel tutorial and others](https://www.youtube.com/@NEDLeducation)
 
-[PraHub Interview Questions](https://prachub.com/interview-questions/solve-markov-ols-rotation-and-coin-toss-probability)
+[PraHub Interview Questions] (https://prachub.com/interview-questions/solve-markov-ols-rotation-and-coin-toss-probability)
 
 [Quant Guild HMM ](https://quantguild.com/dashboard)
 
