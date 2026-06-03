@@ -30,3 +30,5 @@
 * [Expected number of numbers to exceed 1](https://xinweizhang.github.io/Sum-of-n-uniform-random-variables)
 
 * [Deriving the PDF of the kth order statistic from the CDF](https://stats.stackexchange.com/questions/547710/deriving-the-pdf-of-the-kth-order-statistic-from-the-cdf)
+
+* [https://www.youtube.com/watch?v=sQVbeAEorsc&list=PLKI1h_nAkaQoDzI4xDIXzx6U2ergFmedo&index=37](Game theory)
